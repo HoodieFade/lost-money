@@ -4,9 +4,13 @@
 
 Searching is free. Claiming is free. Nobody takes a cut.
 
-## Start
+## How to use it, step by step
 
-Paste this into Codex, Claude Code or any agent that can run commands:
+You don't need to know how to code. You need to have lived or worked in the US at some point.
+
+**1. Open an AI app that can work on your computer.** Codex or Claude Code, for example. A regular chat tab in your browser can't run the search.
+
+**2. Make an empty folder, open it in that app and paste this:**
 
 ```
 Get https://github.com/HoodieFade/lost-money onto my computer, open that folder and read AGENTS.md.
@@ -14,7 +18,30 @@ Find the money that states and federal agencies are holding in my name.
 Show me the plan first, ask me what you need in one message, and never submit a claim for me.
 ```
 
-It asks for your name, the states you lived in and your old addresses. Then it goes looking.
+**3. It asks you a few questions. Answer in plain words, like this:**
+
+```
+My name is Jane Smith, before I got married it was Jane Jones.
+I lived in California and New York.
+Old addresses: 12 Oak St, Fresno 93701 and 40 Pine Ave, Albany 12203.
+Look for my dad too, his name was Robert Jones, he lived in California.
+```
+
+Don't remember an address? The city is enough. Never give it your Social Security number, it doesn't need it.
+
+**4. Let it search.** It goes through California's list by itself. For other states it opens the official page, and if the page asks whether you're human, you click that and tell it to go on.
+
+**5. Tell it which ones are yours.** It shows you the company, the amount and the old address on file. You say yes, no or not sure. Then it makes a page like this one, saved only on your computer:
+
+![Example report with made-up names and amounts](assets/report.png)
+
+*This is an example. The names and amounts are made up.*
+
+**6. Get paid.** Click the claim link, fill in the state's form, add the papers from the list and send it yourself. The state checks it and pays you. Some states take less than a month, others take longer.
+
+### No AI app?
+
+Go to [missingmoney.com](https://www.missingmoney.com/), type your last name and your state, and look through the list. It's free, and most states are in it.
 
 ## What it does
 
