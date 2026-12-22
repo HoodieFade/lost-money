@@ -1,6 +1,6 @@
 # Lost Money
 
-**1 in 7 people in the US has unclaimed money or property waiting.** Old deposits, last paychecks, insurance refunds, bank accounts you forgot. This repo turns your AI agent into the person who goes and finds yours.
+**1 in 7 people in the US has unclaimed money or property waiting.** Old deposits, last paychecks, insurance refunds, bank accounts you forgot. This repo turns Claude Opus 5.6 into the person who goes and finds yours.
 
 Searching is free. Claiming is free. Nobody takes a cut.
 
@@ -8,17 +8,17 @@ Searching is free. Claiming is free. Nobody takes a cut.
 
 You don't need to know how to code. You need to have lived or worked in the US at some point.
 
-**1. Open an AI app that can work on your computer.** Codex or Claude Code, for example. A regular chat tab in your browser can't run the search.
+**1. Open Claude Code and pick Opus 5.6.** The easiest way is the Code tab in the Claude desktop app. You need a paid Claude plan. A regular chat in your browser can't run the search.
 
-**2. Make an empty folder, open it in that app and paste this:**
+**2. Make an empty folder, open it in Claude Code and paste this:**
 
 ```
-Get https://github.com/HoodieFade/lost-money onto my computer, open that folder and read AGENTS.md.
+Get https://github.com/HoodieFade/lost-money onto my computer, open that folder and read CLAUDE.md.
 Find the money that states and federal agencies are holding in my name.
 Show me the plan first, ask me what you need in one message, and never submit a claim for me.
 ```
 
-**3. It asks you a few questions. Answer in plain words, like this:**
+**3. Opus asks you a few questions. Answer in plain words, like this:**
 
 ```
 My name is Jane Smith, before I got married it was Jane Jones.
@@ -39,7 +39,7 @@ Don't remember an address? The city is enough. Never give it your Social Securit
 
 **6. Get paid.** Click the claim link, fill in the state's form, add the papers from the list and send it yourself. The state checks it and pays you. Some states take less than a month, others take longer.
 
-### No AI app?
+### No Claude?
 
 Go to [missingmoney.com](https://www.missingmoney.com/), type your last name and your state, and look through the list. It's free, and most states are in it.
 
@@ -47,12 +47,12 @@ Go to [missingmoney.com](https://www.missingmoney.com/), type your last name and
 
 | Step | Who does it |
 | --- | --- |
-| Searches California's public file, millions of records, right on your computer | the agent, by itself |
-| Takes you to the official page of every state you lived in, all 50 and DC are on the list | the agent |
+| Searches California's public file, millions of records, right on your computer | Opus, by itself |
+| Takes you to the official page of every state you lived in, all 50 and DC are on the list | Opus |
 | Passes the "are you human" check | you |
 | Checks 9 federal places no state list shows, like closed pensions, failed banks and back wages | both |
-| Separates your money from other people with your name, using your old addresses | the agent |
-| Lists the papers for each claim and builds one private report | the agent |
+| Separates your money from other people with your name, using your old addresses | Opus |
+| Lists the papers for each claim and builds one private report | Opus |
 | Presses the last button | you |
 
 ## Try the California search yourself
@@ -88,12 +88,12 @@ It tells you whether the link is an official one. The state gives you the same m
 ## Your data
 
 - `money.py` never sends your name or address anywhere. It downloads the public file and searches it on your computer.
-- Your agent does see what you tell it, the same as anything else you type to it.
+- Claude does see what you tell it, the same as anything else you type to it.
 - It never needs your Social Security number. If a state's claim form asks for it, you type it there yourself.
 
 ## What it can't do
 
-- California is the only state it searches by itself. On the others you may have to pass a human check, and the agent does the rest.
+- California is the only state it searches by itself. On the others you may have to pass a human check, and Opus does the rest.
 - California refused the download when we tried from outside the US. If it refuses yours, use `--file`.
 - A matching name is not proof. Claim only what is yours.
 
@@ -103,6 +103,8 @@ The links come from [NAUPA](https://unclaimed.org/search/), the association of t
 
 Tests: `python -m unittest discover tests`
 
-MIT license. Not a government site and not legal advice.
+Built with Claude Opus 5.6. Other coding agents can start from [AGENTS.md](AGENTS.md).
+
+MIT license. Not a government site, not made by Anthropic and not legal advice.
 
 Made by [@HoodieFade_](https://x.com/HoodieFade_)
