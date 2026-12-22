@@ -5,19 +5,20 @@ permissions:
 jobs:
   unit:
     strategy:
+      fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        os: [ubuntu-24.04, windows-latest, macos-latest]
         python: ["3.9", "3.13"]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with: { python-version: "${{ matrix.python }}" }
       - run: python -m unittest discover tests
   california:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       # Counts only, so no one's name lands in a public log.
-      - run: python3 money.py ca --first Jane --last Smith --min 500 --show 0
+      - run: python3 money.py ca --first Jane --last Smith --show 0
