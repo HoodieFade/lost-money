@@ -27,9 +27,9 @@ Old addresses: 12 Oak St, Fresno 93701 and 40 Pine Ave, Albany 12203.
 Look for my dad too, his name was Robert Jones, he lived in California.
 ```
 
-Don't remember an address? The city is enough. Never give it your Social Security number, it doesn't need it.
+Don't remember an address? The city is enough. Never give it your Social Security number. If an official page asks for it, you type it there yourself.
 
-**4. Let it search.** It goes through California's list by itself. For other states it opens the official page, and if the page asks whether you're human, you click that and tell it to go on.
+**4. Let it search.** It goes through California's list by itself. For other states it opens the official page, and if the page asks whether you're human, you click that and tell it to go on. If the check keeps coming back, open the link in your normal browser and paste what you see.
 
 **5. Tell it which ones are yours.** It shows you the company, the amount and the old address on file. You say yes, no or not sure. Then it makes a page like this one, saved only on your computer:
 
@@ -50,7 +50,7 @@ Go to [missingmoney.com](https://www.missingmoney.com/), type your last name and
 | Searches California's public file, millions of records, right on your computer | Opus, by itself |
 | Takes you to the official page of every state you lived in, all 50 and DC are on the list | Opus |
 | Passes the "are you human" check | you |
-| Checks 9 federal places no state list shows, like closed pensions, failed banks and back wages | both |
+| Opens 9 federal places no state list shows, like closed pensions, failed banks and back wages | both |
 | Separates your money from other people with your name, using your old addresses | Opus |
 | Lists the papers for each claim and builds one private report | Opus |
 | Presses the last button | you |
@@ -89,7 +89,7 @@ It tells you whether the link is an official one. The state gives you the same m
 
 - `money.py` never sends your name or address anywhere. It downloads the public file and searches it on your computer.
 - Claude does see what you tell it, the same as anything else you type to it.
-- It never needs your Social Security number. If a state's claim form asks for it, you type it there yourself.
+- Opus never needs your Social Security number. Some official pages do, even to search. The pension search wants the last 4 digits and the IRS refund check wants the whole number. You type it there yourself.
 
 ## What it can't do
 
