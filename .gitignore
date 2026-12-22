@@ -1,0 +1,6 @@
+__pycache__/
+*.zip
+*.csv
+ca.json
+findings.json
+my-money.html

@@ -1,0 +1,252 @@
+{
+ "checked": "2026-12-22",
+ "list_from": "https://unclaimed.org/search/ and https://www.usa.gov/unclaimed-money",
+ "all_states": {
+  "url": "https://www.missingmoney.com/",
+  "note": "Free, run for the states by NAUPA. Most states are in it, not all, so check your own states below too."
+ },
+ "states": {
+  "AL": {
+   "name": "Alabama",
+   "url": "https://unclaimed.alabama.gov/"
+  },
+  "AK": {
+   "name": "Alaska",
+   "url": "https://unclaimedproperty.alaska.gov/"
+  },
+  "AZ": {
+   "name": "Arizona",
+   "url": "https://azdor.gov/unclaimed-property"
+  },
+  "AR": {
+   "name": "Arkansas",
+   "url": "https://www.claimitar.gov/"
+  },
+  "CA": {
+   "name": "California",
+   "url": "https://claimit.ca.gov/"
+  },
+  "CO": {
+   "name": "Colorado",
+   "url": "https://unclaimedproperty.colorado.gov/"
+  },
+  "CT": {
+   "name": "Connecticut",
+   "url": "https://ctbiglist.gov/"
+  },
+  "DE": {
+   "name": "Delaware",
+   "url": "https://unclaimedproperty.delaware.gov/"
+  },
+  "DC": {
+   "name": "District of Columbia",
+   "url": "https://unclaimedproperty.dc.gov/"
+  },
+  "FL": {
+   "name": "Florida",
+   "url": "https://www.fltreasurehunt.gov/"
+  },
+  "GA": {
+   "name": "Georgia",
+   "url": "https://dor.georgia.gov/unclaimed-property"
+  },
+  "HI": {
+   "name": "Hawaii",
+   "url": "https://unclaimedproperty.ehawaii.gov/lilo/property-search.html"
+  },
+  "ID": {
+   "name": "Idaho",
+   "url": "https://yourmoney.idaho.gov/"
+  },
+  "IL": {
+   "name": "Illinois",
+   "url": "https://icash.illinoistreasurer.gov/"
+  },
+  "IN": {
+   "name": "Indiana",
+   "url": "https://indianaunclaimed.gov/"
+  },
+  "IA": {
+   "name": "Iowa",
+   "url": "https://www.iowatreasurer.gov/for-citizens/great-iowa-treasure-hunt"
+  },
+  "KS": {
+   "name": "Kansas",
+   "url": "https://missingmoney.ks.gov/"
+  },
+  "KY": {
+   "name": "Kentucky",
+   "url": "https://treasury.ky.gov/"
+  },
+  "LA": {
+   "name": "Louisiana",
+   "url": "https://lacashclaim.org/"
+  },
+  "ME": {
+   "name": "Maine",
+   "url": "https://www.maineunclaimedproperty.gov/"
+  },
+  "MD": {
+   "name": "Maryland",
+   "url": "https://www.claimitmd.gov/"
+  },
+  "MA": {
+   "name": "Massachusetts",
+   "url": "https://www.findmassmoney.gov/"
+  },
+  "MI": {
+   "name": "Michigan",
+   "url": "https://unclaimedproperty.michigan.gov/"
+  },
+  "MN": {
+   "name": "Minnesota",
+   "url": "https://unclaimedproperty.mn.gov/"
+  },
+  "MS": {
+   "name": "Mississippi",
+   "url": "https://treasury.ms.gov/for-citizens/unclaimed-property/"
+  },
+  "MO": {
+   "name": "Missouri",
+   "url": "https://treasurer.mo.gov/UnclaimedProperty/"
+  },
+  "MT": {
+   "name": "Montana",
+   "url": "https://revenue.mt.gov/"
+  },
+  "NE": {
+   "name": "Nebraska",
+   "url": "https://nebraskalostcash.nebraska.gov/"
+  },
+  "NV": {
+   "name": "Nevada",
+   "url": "https://www.nvup.gov/"
+  },
+  "NH": {
+   "name": "New Hampshire",
+   "url": "https://www.findnhmoney.gov/"
+  },
+  "NJ": {
+   "name": "New Jersey",
+   "url": "https://www.nj.gov/treasury/unclaimed-property/"
+  },
+  "NM": {
+   "name": "New Mexico",
+   "url": "https://www.tax.newmexico.gov/individuals/what-is-unclaimed-property/search-unclaimed-property/"
+  },
+  "NY": {
+   "name": "New York",
+   "url": "https://www.osc.ny.gov/unclaimed-funds"
+  },
+  "NC": {
+   "name": "North Carolina",
+   "url": "https://www.nccash.gov/"
+  },
+  "ND": {
+   "name": "North Dakota",
+   "url": "https://unclaimedproperty.nd.gov/"
+  },
+  "OH": {
+   "name": "Ohio",
+   "url": "https://unclaimedfunds.ohio.gov/"
+  },
+  "OK": {
+   "name": "Oklahoma",
+   "url": "https://yourmoney.ok.gov/"
+  },
+  "OR": {
+   "name": "Oregon",
+   "url": "https://unclaimed.oregon.gov/"
+  },
+  "PA": {
+   "name": "Pennsylvania",
+   "url": "https://www.searchandclaimpa.gov/"
+  },
+  "RI": {
+   "name": "Rhode Island",
+   "url": "https://www.findrimoney.gov/"
+  },
+  "SC": {
+   "name": "South Carolina",
+   "url": "https://treasurer.sc.gov/what-we-do/for-citizens/unclaimed-property-program/"
+  },
+  "SD": {
+   "name": "South Dakota",
+   "url": "https://southdakota.findyourunclaimedproperty.com/"
+  },
+  "TN": {
+   "name": "Tennessee",
+   "url": "https://claimittn.gov/"
+  },
+  "TX": {
+   "name": "Texas",
+   "url": "https://www.claimittexas.gov/"
+  },
+  "UT": {
+   "name": "Utah",
+   "url": "https://mycash.utah.gov/"
+  },
+  "VT": {
+   "name": "Vermont",
+   "url": "https://www.vermonttreasurer.gov/content/unclaimed-property"
+  },
+  "VA": {
+   "name": "Virginia",
+   "url": "https://www.vamoneysearch.gov/"
+  },
+  "WA": {
+   "name": "Washington",
+   "url": "https://ucp.dor.wa.gov/"
+  },
+  "WV": {
+   "name": "West Virginia",
+   "url": "https://www.wvunclaimedproperty.gov/"
+  },
+  "WI": {
+   "name": "Wisconsin",
+   "url": "https://www.revenue.wi.gov/Pages/UnclaimedProperty/Home.aspx"
+  },
+  "WY": {
+   "name": "Wyoming",
+   "url": "https://statetreasurer.wyo.gov/unclaimed-property/"
+  }
+ },
+ "federal": [
+  {
+   "what": "Tax refund that never arrived",
+   "url": "https://www.irs.gov/refunds"
+  },
+  {
+   "what": "Pension from an employer that closed or ended its plan",
+   "url": "https://www.pbgc.gov/workers-retirees/find-unclaimed-retirement-benefits/search-unclaimed"
+  },
+  {
+   "what": "Back wages an employer was ordered to pay",
+   "url": "https://webapps.dol.gov/wow/"
+  },
+  {
+   "what": "Deposits in a bank that failed",
+   "url": "https://closedbanks.fdic.gov/funds/"
+  },
+  {
+   "what": "Deposits in a credit union that closed",
+   "url": "https://ncua.gov/support-services/conservatorships-liquidations/unclaimed-deposits"
+  },
+  {
+   "what": "Refund on an FHA mortgage",
+   "url": "https://entp.hud.gov/dsrs/refunds/"
+  },
+  {
+   "what": "Life insurance from the VA",
+   "url": "https://insurance.va.gov/UnclaimedFunds/Search"
+  },
+  {
+   "what": "Money from a bankruptcy case",
+   "url": "https://ucf.uscourts.gov/"
+  },
+  {
+   "what": "Old savings bonds",
+   "url": "https://www.treasurydirect.gov/savings-bonds/treasury-hunt/"
+  }
+ ]
+}
